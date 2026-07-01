@@ -1,0 +1,2116 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="綠網關注農田圳溝或埤塘池沼" id="綠網關注農田圳溝或埤塘池沼">
+	<SimpleField name="OBJECTID" type="int"></SimpleField>
+	<SimpleField name="Join_Count" type="int"></SimpleField>
+	<SimpleField name="GridID" type="int"></SimpleField>
+	<SimpleField name="species" type="string"></SimpleField>
+	<SimpleField name="sname" type="string"></SimpleField>
+	<SimpleField name="X" type="float"></SimpleField>
+	<SimpleField name="Y" type="float"></SimpleField>
+	<SimpleField name="X_97" type="float"></SimpleField>
+	<SimpleField name="Y_97" type="float"></SimpleField>
+	<SimpleField name="Source" type="string"></SimpleField>
+	<SimpleField name="descriptio" type="string"></SimpleField>
+</Schema>
+<Folder><name>綠網關注農田圳溝或埤塘池沼</name>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">1</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">1537</SimpleData>
+		<SimpleData name="species">七星鱧</SimpleData>
+		<SimpleData name="sname">Channa asiatica</SimpleData>
+		<SimpleData name="X">120.25300000000</SimpleData>
+		<SimpleData name="Y">23.47400000000</SimpleData>
+		<SimpleData name="X_97">173687.00000000000</SimpleData>
+		<SimpleData name="Y_97">2596933.00000000000</SimpleData>
+		<SimpleData name="Source">河川環境資訊平台_朴子溪流域</SimpleData>
+		<SimpleData name="descriptio">朴子溪橋</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>120.256015050042,23.4742828889459 120.256065671094,23.4652534564885 120.246277714111,23.4652064629683 120.246226427188,23.4742358752214 120.256015050042,23.4742828889459</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">2</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">2281</SimpleData>
+		<SimpleData name="species">七星鱧</SimpleData>
+		<SimpleData name="sname">Channa asiatica</SimpleData>
+		<SimpleData name="X">120.30100000000</SimpleData>
+		<SimpleData name="Y">23.48000000000</SimpleData>
+		<SimpleData name="X_97">178629.00000000000</SimpleData>
+		<SimpleData name="Y_97">2597621.00000000000</SimpleData>
+		<SimpleData name="Source">河川環境資訊平台_朴子溪流域</SimpleData>
+		<SimpleData name="descriptio">介壽大橋</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>120.30491122145,23.4835382604491 120.304958536648,23.4745087414738 120.295169790789,23.4744647998015 120.295121809352,23.4834942998903 120.30491122145,23.4835382604491</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">3</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">2441</SimpleData>
+		<SimpleData name="species">七星鱧</SimpleData>
+		<SimpleData name="sname">Channa asiatica</SimpleData>
+		<SimpleData name="X">120.31100000000</SimpleData>
+		<SimpleData name="Y">23.49600000000</SimpleData>
+		<SimpleData name="X_97">179664.00000000000</SimpleData>
+		<SimpleData name="Y_97">2599390.00000000000</SimpleData>
+		<SimpleData name="Source">河川環境資訊平台_朴子溪流域</SimpleData>
+		<SimpleData name="descriptio">灣內大橋</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>120.314607289412,23.5016406498771 120.314653984929,23.4926111333695 120.304863882641,23.4925677688785 120.304816520214,23.5015972667587 120.314607289412,23.5016406498771</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">4</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">3450</SimpleData>
+		<SimpleData name="species">七星鱧</SimpleData>
+		<SimpleData name="sname">Channa asiatica</SimpleData>
+		<SimpleData name="X">120.36800000000</SimpleData>
+		<SimpleData name="Y">23.51200000000</SimpleData>
+		<SimpleData name="X_97">185499.00000000000</SimpleData>
+		<SimpleData name="Y_97">2601147.00000000000</SimpleData>
+		<SimpleData name="Source">河川環境資訊平台_朴子溪流域</SimpleData>
+		<SimpleData name="descriptio">月眉潭橋</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>120.373266930402,23.5199472424581 120.373309666908,23.5109176408076 120.363518095658,23.5108779320926 120.363474691534,23.5199075166961 120.373266930402,23.5199472424581</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">5</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">4158</SimpleData>
+		<SimpleData name="species">七星鱧</SimpleData>
+		<SimpleData name="sname">Channa asiatica</SimpleData>
+		<SimpleData name="X">120.40600000000</SimpleData>
+		<SimpleData name="Y">23.42300000000</SimpleData>
+		<SimpleData name="X_97">189313.76600000000</SimpleData>
+		<SimpleData name="Y_97">2591301.00000000000</SimpleData>
+		<SimpleData name="Source">河川環境資訊平台_八掌溪流域</SimpleData>
+		<SimpleData name="descriptio">斷面71-通合橋</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>120.412835857358,23.4298028421131 120.412875723881,23.4207730697547 120.40309072755,23.420735982956 120.403050196708,23.4297657393454 120.412835857358,23.4298028421131</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">6</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">4431</SimpleData>
+		<SimpleData name="species">七星鱧</SimpleData>
+		<SimpleData name="sname">Channa asiatica</SimpleData>
+		<SimpleData name="X">120.43100000000</SimpleData>
+		<SimpleData name="Y">22.59500000000</SimpleData>
+		<SimpleData name="X_97">191466.51000000001</SimpleData>
+		<SimpleData name="Y_97">2499573.52000000002</SimpleData>
+		<SimpleData name="Source">河川環境資訊平台_高屏溪流域</SimpleData>
+		<SimpleData name="descriptio">萬大大橋</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>120.435872865562,22.5990897458733 120.435909656375,22.5900589899395 120.426184332355,22.5900245409922 120.426146907326,22.5990552816671 120.435872865562,22.5990897458733</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">7</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">4440</SimpleData>
+		<SimpleData name="species">七星鱧</SimpleData>
+		<SimpleData name="sname">Channa asiatica</SimpleData>
+		<SimpleData name="X">120.43500000000</SimpleData>
+		<SimpleData name="Y">22.67300000000</SimpleData>
+		<SimpleData name="X_97">191893.10000000001</SimpleData>
+		<SimpleData name="Y_97">2508205.77000000002</SimpleData>
+		<SimpleData name="Source">河川環境資訊平台_高屏溪流域</SimpleData>
+		<SimpleData name="descriptio">武洛溪匯流處</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>120.435540904468,22.6803660895108 120.435577864102,22.6713354255686 120.425846820503,22.6713008392219 120.425809223743,22.6803314878878 120.435540904468,22.6803660895108</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">8</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">4612</SimpleData>
+		<SimpleData name="species">七星鱧</SimpleData>
+		<SimpleData name="sname">Channa asiatica</SimpleData>
+		<SimpleData name="X">120.43700000000</SimpleData>
+		<SimpleData name="Y">22.55400000000</SimpleData>
+		<SimpleData name="X_97">192140.35000000001</SimpleData>
+		<SimpleData name="Y_97">2495034.25999999978</SimpleData>
+		<SimpleData name="Source">河川環境資訊平台_高屏溪流域</SimpleData>
+		<SimpleData name="descriptio">牛稠溪匯流處</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>120.445743358475,22.5630004761013 120.445779441468,22.553969664375 120.436056632375,22.5539358641832 120.436019916452,22.5629666609191 120.445743358475,22.5630004761013</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">9</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">4909</SimpleData>
+		<SimpleData name="species">七星鱧</SimpleData>
+		<SimpleData name="sname">Channa asiatica</SimpleData>
+		<SimpleData name="X">120.45100000000</SimpleData>
+		<SimpleData name="Y">23.51200000000</SimpleData>
+		<SimpleData name="X_97">193971.00000000000</SimpleData>
+		<SimpleData name="Y_97">2601067.00000000000</SimpleData>
+		<SimpleData name="Source">河川環境資訊平台_朴子溪流域</SimpleData>
+		<SimpleData name="descriptio">牛稠溪橋</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>120.451605580534,23.5202428797021 120.45164297588,23.5112131511882 120.44185124352,23.5111783668183 120.441813180509,23.5202080803992 120.451605580534,23.5202428797021</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">10</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">5424</SimpleData>
+		<SimpleData name="species">七星鱧</SimpleData>
+		<SimpleData name="sname">Channa asiatica</SimpleData>
+		<SimpleData name="X">120.47500000000</SimpleData>
+		<SimpleData name="Y">22.84700000000</SimpleData>
+		<SimpleData name="X_97">196124.34000000000</SimpleData>
+		<SimpleData name="Y_97">2527487.91999999993</SimpleData>
+		<SimpleData name="Source">河川環境資訊平台_高屏溪流域</SimpleData>
+		<SimpleData name="descriptio">溪州大橋</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>120.483554611522,22.8521122714516 120.483588712466,22.8430817299199 120.473845416839,22.843049833521 120.473810672572,22.852080361048 120.483554611522,22.8521122714516</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">11</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">5427</SimpleData>
+		<SimpleData name="species">七星鱧</SimpleData>
+		<SimpleData name="sname">Channa asiatica</SimpleData>
+		<SimpleData name="X">120.48000000000</SimpleData>
+		<SimpleData name="Y">22.87600000000</SimpleData>
+		<SimpleData name="X_97">196640.31000000000</SimpleData>
+		<SimpleData name="Y_97">2530614.37000000011</SimpleData>
+		<SimpleData name="Source">河川環境資訊平台_高屏溪流域</SimpleData>
+		<SimpleData name="descriptio">新旗尾橋</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>120.483452205094,22.8792038343046 120.483486357841,22.8701733236472 120.473741131271,22.8701413852288 120.473706334226,22.8791718818761 120.483452205094,22.8792038343046</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">12</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">6445</SimpleData>
+		<SimpleData name="species">七星鱧</SimpleData>
+		<SimpleData name="sname">Channa asiatica</SimpleData>
+		<SimpleData name="X">120.52500000000</SimpleData>
+		<SimpleData name="Y">22.88700000000</SimpleData>
+		<SimpleData name="X_97">201287.26000000001</SimpleData>
+		<SimpleData name="Y_97">2531812.35000000009</SimpleData>
+		<SimpleData name="Source">河川環境資訊平台_高屏溪流域</SimpleData>
+		<SimpleData name="descriptio">中壇橋</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>120.532150865256,22.8883852053581 120.532181812082,22.879354638867 120.522435858085,22.8793256723123 120.52240426661,22.8883562261009 120.532150865256,22.8883852053581</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">13</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">6658</SimpleData>
+		<SimpleData name="species">七星鱧</SimpleData>
+		<SimpleData name="sname">Channa asiatica</SimpleData>
+		<SimpleData name="X">120.54100000000</SimpleData>
+		<SimpleData name="Y">22.89700000000</SimpleData>
+		<SimpleData name="X_97">202911.85000000001</SimpleData>
+		<SimpleData name="Y_97">2532932.27000000002</SimpleData>
+		<SimpleData name="Source">河川環境資訊平台_高屏溪流域</SimpleData>
+		<SimpleData name="descriptio">東門橋</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>120.541867162057,22.8974441558075 120.541897479555,22.8884135871666 120.532150865256,22.8883852053581 120.532119902778,22.8974157615568 120.541867162057,22.8974441558075</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">14</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">6680</SimpleData>
+		<SimpleData name="species">七星鱧</SimpleData>
+		<SimpleData name="sname">Channa asiatica</SimpleData>
+		<SimpleData name="X">120.53300000000</SimpleData>
+		<SimpleData name="Y">23.08900000000</SimpleData>
+		<SimpleData name="X_97">202187.00000000000</SimpleData>
+		<SimpleData name="Y_97">2554259.00000000000</SimpleData>
+		<SimpleData name="Source">河川環境資訊平台_曾文溪流域</SimpleData>
+		<SimpleData name="descriptio">清芳橋</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>120.541196290329,23.0961140559579 120.541226946158,23.0870837145109 120.531466066812,23.0870550586023 120.531434758805,23.0960853875717 120.541196290329,23.0961140559579</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">15</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">7156</SimpleData>
+		<SimpleData name="species">七星鱧</SimpleData>
+		<SimpleData name="sname">Channa asiatica</SimpleData>
+		<SimpleData name="X">120.55400000000</SimpleData>
+		<SimpleData name="Y">23.52500000000</SimpleData>
+		<SimpleData name="X_97">204438.00000000000</SimpleData>
+		<SimpleData name="Y_97">2602453.00000000000</SimpleData>
+		<SimpleData name="Source">河川環境資訊平台_朴子溪流域</SimpleData>
+		<SimpleData name="descriptio">竹崎大橋</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>120.5592930726,23.5296148911203 120.559323138255,23.52058502629 120.549530551426,23.5205570013565 120.549499817716,23.529586854159 120.5592930726,23.5296148911203</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">16</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">7373</SimpleData>
+		<SimpleData name="species">七星鱧</SimpleData>
+		<SimpleData name="sname">Channa asiatica</SimpleData>
+		<SimpleData name="X">120.56400000000</SimpleData>
+		<SimpleData name="Y">23.52500000000</SimpleData>
+		<SimpleData name="X_97">205504.00000000000</SimpleData>
+		<SimpleData name="Y_97">2602524.00000000000</SimpleData>
+		<SimpleData name="Source">河川環境資訊平台_朴子溪流域</SimpleData>
+		<SimpleData name="descriptio">松竹橋</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>120.569086342472,23.5296423119407 120.569115740068,23.5206124353471 120.559323138255,23.52058502629 120.5592930726,23.5296148911203 120.569086342472,23.5296423119407</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">17</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">9056</SimpleData>
+		<SimpleData name="species">七星鱧</SimpleData>
+		<SimpleData name="sname">Channa asiatica</SimpleData>
+		<SimpleData name="X">120.63136800000</SimpleData>
+		<SimpleData name="Y">24.30689700000</SimpleData>
+		<SimpleData name="X_97">212584.09841100001</SimpleData>
+		<SimpleData name="Y_97">2689061.65065000020</SimpleData>
+		<SimpleData name="Source">Field Museum of Natural History (Zoology) Fish Collection</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>120.635441297469,24.3153822711295 120.63546710499,24.3063532442269 120.625615027046,24.3063292789726 120.625588522075,24.315358295845 120.635441297469,24.3153822711295</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">18</SimpleData>
+		<SimpleData name="Join_Count">2</SimpleData>
+		<SimpleData name="GridID">14460</SimpleData>
+		<SimpleData name="species">七星鱧</SimpleData>
+		<SimpleData name="sname">Channa asiatica</SimpleData>
+		<SimpleData name="X">120.82000000000</SimpleData>
+		<SimpleData name="Y">24.60000000000</SimpleData>
+		<SimpleData name="X_97">231772.40035600000</SimpleData>
+		<SimpleData name="Y_97">2721485.94539000001</SimpleData>
+		<SimpleData name="Source">Taiwan Fisheries Research Institute – Digital archives of coastal and offshore specimens</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>120.822241011861,24.6046439766858 120.822253765236,24.5956151552082 120.812379014894,24.5956031733735 120.812365553011,24.6046319898807 120.822241011861,24.6046439766858</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">19</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">14723</SimpleData>
+		<SimpleData name="species">七星鱧</SimpleData>
+		<SimpleData name="sname">Channa asiatica</SimpleData>
+		<SimpleData name="X">120.83000000000</SimpleData>
+		<SimpleData name="Y">24.23000000000</SimpleData>
+		<SimpleData name="X_97">232734.78980699999</SimpleData>
+		<SimpleData name="Y_97">2680505.86257999996</SimpleData>
+		<SimpleData name="Source">National Museum of Natural Science</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>120.832605520018,24.2344645914479 120.832617325589,24.2254353235779 120.822771321731,24.2254241816093 120.822758821726,24.2344534448042 120.832605520018,24.2344645914479</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">20</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">18404</SimpleData>
+		<SimpleData name="species">七星鱧</SimpleData>
+		<SimpleData name="sname">Channa asiatica</SimpleData>
+		<SimpleData name="X">120.96000000000</SimpleData>
+		<SimpleData name="Y">23.96000000000</SimpleData>
+		<SimpleData name="X_97">245929.07888500000</SimpleData>
+		<SimpleData name="Y_97">2650593.82785000000</SimpleData>
+		<SimpleData name="Source">Life Science National Tsing Hua University</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>120.960695743701,23.9636677605938 120.960698480756,23.954638136383 120.950873103479,23.9546353072759 120.950869682161,23.9636649302894 120.960695743701,23.9636677605938</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">21</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">22690</SimpleData>
+		<SimpleData name="species">七星鱧</SimpleData>
+		<SimpleData name="sname">Channa asiatica</SimpleData>
+		<SimpleData name="X">121.10936000000</SimpleData>
+		<SimpleData name="Y">24.84790000000</SimpleData>
+		<SimpleData name="X_97">261053.00000000000</SimpleData>
+		<SimpleData name="Y_97">2748936.00000000000</SimpleData>
+		<SimpleData name="Source">河川環境資訊平台_鳳山溪流域</SimpleData>
+		<SimpleData name="descriptio">汶水坑幹線合流處</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.118737250219,24.8484770196704 121.118728635496,24.8394484675041 121.108834597231,24.8394559992811 121.108842494065,24.8484845545489 121.118737250219,24.8484770196704</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">22</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">25264</SimpleData>
+		<SimpleData name="species">七星鱧</SimpleData>
+		<SimpleData name="sname">Channa asiatica</SimpleData>
+		<SimpleData name="X">121.20907200000</SimpleData>
+		<SimpleData name="Y">24.83488900000</SimpleData>
+		<SimpleData name="X_97">271131.87208900001</SimpleData>
+		<SimpleData name="Y_97">2747506.07736000000</SimpleData>
+		<SimpleData name="Source">陳義雄</SimpleData>
+		<SimpleData name="descriptio">龍潭采運野塘</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.217668730677,24.8393371286579 121.217652944823,24.8303086114238 121.207759681574,24.8303226866676 121.207774749906,24.839351209699 121.217668730677,24.8393371286579</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">23</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">25767</SimpleData>
+		<SimpleData name="species">七星鱧</SimpleData>
+		<SimpleData name="sname">Channa asiatica</SimpleData>
+		<SimpleData name="X">121.22765600000</SimpleData>
+		<SimpleData name="Y">24.88270000000</SimpleData>
+		<SimpleData name="X_97">273001.40374099999</SimpleData>
+		<SimpleData name="Y_97">2752804.53311000019</SimpleData>
+		<SimpleData name="Source">陳義雄</SimpleData>
+		<SimpleData name="descriptio">龍潭黃泥塘</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.23754289882,24.884449362178 121.237525636089,24.8754209119573 121.227628797444,24.8754363281864 121.227645340914,24.8844647847483 121.23754289882,24.884449362178</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">24</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">30917</SimpleData>
+		<SimpleData name="species">七星鱧</SimpleData>
+		<SimpleData name="sname">Channa asiatica</SimpleData>
+		<SimpleData name="X">121.45000000000</SimpleData>
+		<SimpleData name="Y">25.18000000000</SimpleData>
+		<SimpleData name="X_97">295356.89782399999</SimpleData>
+		<SimpleData name="Y_97">2785790.71378999995</SimpleData>
+		<SimpleData name="Source">Fishbase</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.45638729654,25.1818698711103 121.45635367848,25.1728419918713 121.446433186981,25.1728722453323 121.446466074291,25.181900136906 121.45638729654,25.1818698711103</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">25</SimpleData>
+		<SimpleData name="Join_Count">2</SimpleData>
+		<SimpleData name="GridID">31972</SimpleData>
+		<SimpleData name="species">七星鱧</SimpleData>
+		<SimpleData name="sname">Channa asiatica</SimpleData>
+		<SimpleData name="X">121.49745900000</SimpleData>
+		<SimpleData name="Y">25.04999100000</SimpleData>
+		<SimpleData name="X_97">300193.58057100000</SimpleData>
+		<SimpleData name="Y_97">2771406.82649999997</SimpleData>
+		<SimpleData name="Source">Field Museum of Natural History (Zoology) Fish Collection</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.505472987348,25.055318170881 121.505435966829,25.0462902027751 121.495525753102,25.0463235889634 121.495562047823,25.0553515707321 121.505472987348,25.055318170881</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">26</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">33838</SimpleData>
+		<SimpleData name="species">七星鱧</SimpleData>
+		<SimpleData name="sname">Channa asiatica</SimpleData>
+		<SimpleData name="X">121.60000000000</SimpleData>
+		<SimpleData name="Y">25.05000000000</SimpleData>
+		<SimpleData name="X_97">310540.17929300002</SimpleData>
+		<SimpleData name="Y_97">2771449.89141000016</SimpleData>
+		<SimpleData name="Source">The Fish Database of Taiwan</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.604581339837,25.0549478015241 121.604537061675,25.045919984923 121.594627042743,25.0459599812111 121.59467059517,25.0549878141799 121.604581339837,25.0549478015241</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">27</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">34789</SimpleData>
+		<SimpleData name="species">七星鱧</SimpleData>
+		<SimpleData name="sname">Channa asiatica</SimpleData>
+		<SimpleData name="X">121.66666700000</SimpleData>
+		<SimpleData name="Y">25.00000000000</SimpleData>
+		<SimpleData name="X_97">317294.34676799999</SimpleData>
+		<SimpleData name="Y_97">2765943.02490000008</SimpleData>
+		<SimpleData name="Source">SIO Marine Vertebrate Collection</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.673660142361,25.0004828656418 121.673610927329,24.9914551048685 121.663705412377,24.9914996183902 121.663753903827,25.000527397409 121.673660142361,25.0004828656418</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">28</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">35201</SimpleData>
+		<SimpleData name="species">七星鱧</SimpleData>
+		<SimpleData name="sname">Channa asiatica</SimpleData>
+		<SimpleData name="X">121.71047000000</SimpleData>
+		<SimpleData name="Y">24.74947000000</SimpleData>
+		<SimpleData name="X_97">321861.11800000002</SimpleData>
+		<SimpleData name="Y_97">2738213.45800000010</SimpleData>
+		<SimpleData name="Source">河川環境資訊平台_蘭陽溪流域</SimpleData>
+		<SimpleData name="descriptio">茄苳林</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.711886733009,24.7565467740959 121.711835301863,24.7475187915897 121.701949288153,24.7475654215641 121.702000005164,24.7565934233231 121.711886733009,24.7565467740959</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">29</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">36494</SimpleData>
+		<SimpleData name="species">七星鱧</SimpleData>
+		<SimpleData name="sname">Channa asiatica</SimpleData>
+		<SimpleData name="X">121.86765600000</SimpleData>
+		<SimpleData name="Y">24.58487900000</SimpleData>
+		<SimpleData name="X_97">337875.00000000000</SimpleData>
+		<SimpleData name="Y_97">2720076.00000000000</SimpleData>
+		<SimpleData name="Source">CAS Ichthyology (ICH)</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.868943997503,24.5932125157406 121.868881689922,24.5841846799425 121.859008910604,24.5842413177431 121.859070510421,24.5932691770414 121.868943997503,24.5932125157406</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">30</SimpleData>
+		<SimpleData name="Join_Count">2</SimpleData>
+		<SimpleData name="GridID">10525</SimpleData>
+		<SimpleData name="species">斯奈德小魚巴</SimpleData>
+		<SimpleData name="sname">Puntius snyderi</SimpleData>
+		<SimpleData name="X">120.69125200000</SimpleData>
+		<SimpleData name="Y">23.91918700000</SimpleData>
+		<SimpleData name="X_97">218567.79772599999</SimpleData>
+		<SimpleData name="Y_97">2646108.03256000020</SimpleData>
+		<SimpleData name="Source">Field Museum of Natural History (Zoology) Fish Collection</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>120.695478447927,23.9272525240366 120.695499617712,23.9182229830248 120.685677138136,23.918203213227 120.685655285489,23.9272327458625 120.695478447927,23.9272525240366</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">31</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">11105</SimpleData>
+		<SimpleData name="species">斯奈德小魚巴</SimpleData>
+		<SimpleData name="sname">Puntius snyderi</SimpleData>
+		<SimpleData name="X">120.70766700000</SimpleData>
+		<SimpleData name="Y">24.00777800000</SimpleData>
+		<SimpleData name="X_97">220259.27432400000</SimpleData>
+		<SimpleData name="Y_97">2655915.60735000018</SimpleData>
+		<SimpleData name="Source">陳義雄</SimpleData>
+		<SimpleData name="descriptio">霧峰烏溪野塘</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>120.714946126447,24.0085557311811 120.714966018723,23.9995262699199 120.705137360588,23.9995076846576 120.705116782402,24.0085371380649 120.714946126447,24.0085557311811</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">32</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">11106</SimpleData>
+		<SimpleData name="species">斯奈德小魚巴</SimpleData>
+		<SimpleData name="sname">Puntius snyderi</SimpleData>
+		<SimpleData name="X">120.71000000000</SimpleData>
+		<SimpleData name="Y">24.01000000000</SimpleData>
+		<SimpleData name="X_97">220497.13159800001</SimpleData>
+		<SimpleData name="Y_97">2656160.97766999993</SimpleData>
+		<SimpleData name="Source">National Museum of Natural Science</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>120.714926224353,24.0175851817935 120.714946126447,24.0085557311811 120.705116782402,24.0085371380649 120.705096194059,24.0175665808221 120.714926224353,24.0175851817935</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">33</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">13238</SimpleData>
+		<SimpleData name="species">斯奈德小魚巴</SimpleData>
+		<SimpleData name="sname">Puntius snyderi</SimpleData>
+		<SimpleData name="X">120.78000000000</SimpleData>
+		<SimpleData name="Y">24.49000000000</SimpleData>
+		<SimpleData name="X_97">227702.37795600001</SimpleData>
+		<SimpleData name="Y_97">2709308.71320000011</SimpleData>
+		<SimpleData name="Source">National Museum of Natural Science</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>120.782925764868,24.4962458276171 120.782941261214,24.4872168978005 120.773075014276,24.4872023978279 120.773058813569,24.4962313216097 120.782925764868,24.4962458276171</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">34</SimpleData>
+		<SimpleData name="Join_Count">2</SimpleData>
+		<SimpleData name="GridID">17662</SimpleData>
+		<SimpleData name="species">斯奈德小魚巴</SimpleData>
+		<SimpleData name="sname">Puntius snyderi</SimpleData>
+		<SimpleData name="X">120.93000000000</SimpleData>
+		<SimpleData name="Y">24.52000000000</SimpleData>
+		<SimpleData name="X_97">242906.99614800001</SimpleData>
+		<SimpleData name="Y_97">2712615.40059000021</SimpleData>
+		<SimpleData name="Source">International Barcode of Life project (iBOL)</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>120.930915943865,24.5234729528104 120.930920881808,24.5144439970501 120.921052443242,24.5144391576401 120.921046799881,24.5234681113879 120.930915943865,24.5234729528104</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">35</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">25767</SimpleData>
+		<SimpleData name="species">斯奈德小魚巴</SimpleData>
+		<SimpleData name="sname">Puntius snyderi</SimpleData>
+		<SimpleData name="X">121.22765600000</SimpleData>
+		<SimpleData name="Y">24.88270000000</SimpleData>
+		<SimpleData name="X_97">273001.40374099999</SimpleData>
+		<SimpleData name="Y_97">2752804.53311000019</SimpleData>
+		<SimpleData name="Source">陳義雄</SimpleData>
+		<SimpleData name="descriptio">龍潭黃泥塘</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.23754289882,24.884449362178 121.237525636089,24.8754209119573 121.227628797444,24.8754363281864 121.227645340914,24.8844647847483 121.23754289882,24.884449362178</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">36</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">32581</SimpleData>
+		<SimpleData name="species">斯奈德小魚巴</SimpleData>
+		<SimpleData name="sname">Puntius snyderi</SimpleData>
+		<SimpleData name="X">121.52634100000</SimpleData>
+		<SimpleData name="Y">25.07275300000</SimpleData>
+		<SimpleData name="X_97">303098.01375699998</SimpleData>
+		<SimpleData name="Y_97">2773938.87929000007</SimpleData>
+		<SimpleData name="Source">CAS Ichthyology (ICH)</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.535284149719,25.0732698214247 121.535244913918,25.064241917994 121.525333303033,25.0642773162157 121.525371812353,25.0733052341247 121.535284149719,25.0732698214247</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">37</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">35401</SimpleData>
+		<SimpleData name="species">斯奈德小魚巴</SimpleData>
+		<SimpleData name="sname">Puntius snyderi</SimpleData>
+		<SimpleData name="X">121.72299000000</SimpleData>
+		<SimpleData name="Y">24.68416000000</SimpleData>
+		<SimpleData name="X_97">323165.00000000000</SimpleData>
+		<SimpleData name="Y_97">2730988.00000000000</SimpleData>
+		<SimpleData name="Source">河川環境資訊平台_蘭陽溪流域</SimpleData>
+		<SimpleData name="descriptio">分洪堰人行橋</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.731237957289,24.6842276660035 121.731185303259,24.6751996350571 121.721305040369,24.6752474108161 121.721356983054,24.6842754615315 121.731237957289,24.6842276660035</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">38</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">17319</SimpleData>
+		<SimpleData name="species">溪流細鯽</SimpleData>
+		<SimpleData name="sname">Aphyocypris amnis</SimpleData>
+		<SimpleData name="X">120.91999000000</SimpleData>
+		<SimpleData name="Y">23.85931000000</SimpleData>
+		<SimpleData name="X_97">241850.82800000001</SimpleData>
+		<SimpleData name="Y_97">2639444.55400000000</SimpleData>
+		<SimpleData name="Source">The Fish Database of Taiwan</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>120.921451575621,23.8643262861315 120.921457020033,23.8552965516856 120.911639156125,23.8552912326796 120.911633031164,23.8643209648674 120.921451575621,23.8643262861315</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">39</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">27486</SimpleData>
+		<SimpleData name="species">臺灣梅氏魚扁</SimpleData>
+		<SimpleData name="sname">Metzia formosae</SimpleData>
+		<SimpleData name="X">121.30096900000</SimpleData>
+		<SimpleData name="Y">24.91058100000</SimpleData>
+		<SimpleData name="X_97">280401.85065400001</SimpleData>
+		<SimpleData name="Y_97">2755906.93502000021</SimpleData>
+		<SimpleData name="Source">陳義雄</SimpleData>
+		<SimpleData name="descriptio">大溪大鶯野塘</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.306892507432,24.9114081581809 121.306870177493,24.9023797927258 121.296971246022,24.9023998255419 121.296992855675,24.9114281992304 121.306892507432,24.9114081581809</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">40</SimpleData>
+		<SimpleData name="Join_Count">2</SimpleData>
+		<SimpleData name="GridID">34293</SimpleData>
+		<SimpleData name="species">臺灣梅氏魚扁</SimpleData>
+		<SimpleData name="sname">Metzia formosae</SimpleData>
+		<SimpleData name="X">121.63000000000</SimpleData>
+		<SimpleData name="Y">25.07000000000</SimpleData>
+		<SimpleData name="X_97">313556.94711800001</SimpleData>
+		<SimpleData name="Y_97">2773678.98991000000</SimpleData>
+		<SimpleData name="Source">National Museum of Natural Science</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.634406422003,25.0728792946578 121.634359921731,25.0638515508922 121.624448516301,25.063893564467 121.624494290157,25.0729213254166 121.634406422003,25.0728792946578</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">41</SimpleData>
+		<SimpleData name="Join_Count">2</SimpleData>
+		<SimpleData name="GridID">34294</SimpleData>
+		<SimpleData name="species">臺灣梅氏魚扁</SimpleData>
+		<SimpleData name="sname">Metzia formosae</SimpleData>
+		<SimpleData name="X">121.63000000000</SimpleData>
+		<SimpleData name="Y">25.08000000000</SimpleData>
+		<SimpleData name="X_97">313551.78518499999</SimpleData>
+		<SimpleData name="Y_97">2774786.66239000019</SimpleData>
+		<SimpleData name="Source">Fishbase</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.634452944759,25.0819070273642 121.634406422003,25.0728792946578 121.624494290157,25.0729213254166 121.624540086145,25.0819490753095 121.634452944759,25.0819070273642</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">42</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">35546</SimpleData>
+		<SimpleData name="species">臺灣梅氏魚扁</SimpleData>
+		<SimpleData name="sname">Metzia formosae</SimpleData>
+		<SimpleData name="X">121.74000000000</SimpleData>
+		<SimpleData name="Y">25.08000000000</SimpleData>
+		<SimpleData name="X_97">324648.49711499998</SimpleData>
+		<SimpleData name="Y_97">2774842.90036999993</SimpleData>
+		<SimpleData name="Source">Life Science National Tsing Hua University</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.743492827827,25.0814008062844 121.743438311128,25.0723732804876 121.733526445918,25.0724225904341 121.733580235935,25.0814501363936 121.743492827827,25.0814008062844</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">43</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">35611</SimpleData>
+		<SimpleData name="species">臺灣梅氏魚扁</SimpleData>
+		<SimpleData name="sname">Metzia formosae</SimpleData>
+		<SimpleData name="X">121.75000000000</SimpleData>
+		<SimpleData name="Y">24.76000000000</SimpleData>
+		<SimpleData name="X_97">325852.80718100001</SimpleData>
+		<SimpleData name="Y_97">2739403.08986000018</SimpleData>
+		<SimpleData name="Source">National Museum of Natural Science</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.7514877048,24.7653815462708 121.751433390794,24.756353654456 121.741546765081,24.7564029127624 121.741600364638,24.7654308249096 121.7514877048,24.7653815462708</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">44</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">35709</SimpleData>
+		<SimpleData name="species">臺灣梅氏魚扁</SimpleData>
+		<SimpleData name="sname">Metzia formosae</SimpleData>
+		<SimpleData name="X">121.76000000000</SimpleData>
+		<SimpleData name="Y">24.77000000000</SimpleData>
+		<SimpleData name="X_97">326858.06149800000</SimpleData>
+		<SimpleData name="Y_97">2740516.31894000014</SimpleData>
+		<SimpleData name="Source">National Museum of Natural Science</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.761430073758,24.7743594753287 121.761375018553,24.7653316151097 121.7514877048,24.7653815462708 121.751542045217,24.7744094270943 121.761430073758,24.7743594753287</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">45</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">36302</SimpleData>
+		<SimpleData name="species">臺灣梅氏魚扁</SimpleData>
+		<SimpleData name="sname">Metzia formosae</SimpleData>
+		<SimpleData name="X">121.83000000000</SimpleData>
+		<SimpleData name="Y">24.72000000000</SimpleData>
+		<SimpleData name="X_97">333970.98803900002</SimpleData>
+		<SimpleData name="Y_97">2735019.19560999982</SimpleData>
+		<SimpleData name="Source">The Fish Database of Taiwan</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.830345504026,24.7288528830338 121.830285591392,24.7198251195383 121.820402040662,24.7198795057577 121.820461240304,24.7289072917267 121.830345504026,24.7288528830338</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">46</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">20901</SimpleData>
+		<SimpleData name="species">菊池氏細鯽</SimpleData>
+		<SimpleData name="sname">Aphyocypris kikuchii</SimpleData>
+		<SimpleData name="X">121.05000000000</SimpleData>
+		<SimpleData name="Y">22.85000000000</SimpleData>
+		<SimpleData name="X_97">255131.26072300001</SimpleData>
+		<SimpleData name="Y_97">2527674.21096999990</SimpleData>
+		<SimpleData name="Source">Life Science National Tsing Hua University</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.058466418909,22.8529392848479 121.058462558159,22.8439083803577 121.048718801451,22.8439116596369 121.048722018744,22.852942565567 121.058466418909,22.8529392848479</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">47</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">21418</SimpleData>
+		<SimpleData name="species">菊池氏細鯽</SimpleData>
+		<SimpleData name="sname">Aphyocypris kikuchii</SimpleData>
+		<SimpleData name="X">121.07000000000</SimpleData>
+		<SimpleData name="Y">22.79000000000</SimpleData>
+		<SimpleData name="X_97">257186.91369300001</SimpleData>
+		<SimpleData name="Y_97">2521031.21650000010</SimpleData>
+		<SimpleData name="Source">Life Science National Tsing Hua University</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.077924366132,22.7987453754552 121.077919234087,22.7897144132424 121.068179335515,22.7897188732088 121.068183826055,22.7987498373836 121.077924366132,22.7987453754552</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">48</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">23762</SimpleData>
+		<SimpleData name="species">菊池氏細鯽</SimpleData>
+		<SimpleData name="sname">Aphyocypris kikuchii</SimpleData>
+		<SimpleData name="X">121.16000000000</SimpleData>
+		<SimpleData name="Y">22.76000000000</SimpleData>
+		<SimpleData name="X_97">266430.83453400002</SimpleData>
+		<SimpleData name="Y_97">2517716.49740000023</SimpleData>
+		<SimpleData name="Source">The Fish Database of Taiwan</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.165545481757,22.7625546542423 121.165534598318,22.7535236805808 121.155797297577,22.7535334751999 121.155807540822,22.7625644531754 121.165545481757,22.7625546542423</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">49</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">23790</SimpleData>
+		<SimpleData name="species">菊池氏細鯽</SimpleData>
+		<SimpleData name="sname">Aphyocypris kikuchii</SimpleData>
+		<SimpleData name="X">121.16573300000</SimpleData>
+		<SimpleData name="Y">23.01355500000</SimpleData>
+		<SimpleData name="X_97">266987.98730899999</SimpleData>
+		<SimpleData name="Y_97">2545794.27015999984</SimpleData>
+		<SimpleData name="Source">University of Michigan Museum of Zoology, Division of Fishes</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.165852465592,23.015417758157 121.165841426944,23.0063870716908 121.156086077697,23.0063969873107 121.156096467022,23.0154276781064 121.165852465592,23.015417758157</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">50</SimpleData>
+		<SimpleData name="Join_Count">2</SimpleData>
+		<SimpleData name="GridID">24044</SimpleData>
+		<SimpleData name="species">菊池氏細鯽</SimpleData>
+		<SimpleData name="sname">Aphyocypris kikuchii</SimpleData>
+		<SimpleData name="X">121.16956500000</SimpleData>
+		<SimpleData name="Y">22.97376900000</SimpleData>
+		<SimpleData name="X_97">267385.86998299998</SimpleData>
+		<SimpleData name="Y_97">2541388.64604000002</SimpleData>
+		<SimpleData name="Source">University of Michigan Museum of Zoology, Division of Fishes</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.175561742065,22.9792844477232 121.175550077656,22.9702537246684 121.16579732799,22.9702642228651 121.165808344386,22.9792949505095 121.175561742065,22.9792844477232</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">51</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">24313</SimpleData>
+		<SimpleData name="species">菊池氏細鯽</SimpleData>
+		<SimpleData name="sname">Aphyocypris kikuchii</SimpleData>
+		<SimpleData name="X">121.18215000000</SimpleData>
+		<SimpleData name="Y">23.06979000000</SimpleData>
+		<SimpleData name="X_97">268663.02094399999</SimpleData>
+		<SimpleData name="Y_97">2552022.83507000003</SimpleData>
+		<SimpleData name="Source">花東縱谷農田水圳生態評核計畫</SimpleData>
+		<SimpleData name="descriptio">台東關山德高里儲木池灌溉溝渠</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.185450981051,23.0786105651225 121.185438600169,23.0695799602928 121.175678710258,23.0695911117817 121.175690439526,23.07862172147 121.185450981051,23.0786105651225</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">52</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">25068</SimpleData>
+		<SimpleData name="species">菊池氏細鯽</SimpleData>
+		<SimpleData name="sname">Aphyocypris kikuchii</SimpleData>
+		<SimpleData name="X">121.20751000000</SimpleData>
+		<SimpleData name="Y">23.06896000000</SimpleData>
+		<SimpleData name="X_97">271261.53494699998</SimpleData>
+		<SimpleData name="Y_97">2551934.38776999991</SimpleData>
+		<SimpleData name="Source">花東縱谷農田水圳生態評核計畫</SimpleData>
+		<SimpleData name="descriptio">台東池上富興社區濕地旁田區水溝</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.214718231192,23.0695428891945 121.214703902695,23.0605122901924 121.204944683747,23.0605252443497 121.204958360964,23.0695558489976 121.214718231192,23.0695428891945</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">53</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">25069</SimpleData>
+		<SimpleData name="species">菊池氏細鯽</SimpleData>
+		<SimpleData name="sname">Aphyocypris kikuchii</SimpleData>
+		<SimpleData name="X">121.20508000000</SimpleData>
+		<SimpleData name="Y">23.07033000000</SimpleData>
+		<SimpleData name="X_97">271012.34291599999</SimpleData>
+		<SimpleData name="Y_97">2552085.74263000023</SimpleData>
+		<SimpleData name="Source">花東縱谷農田水圳生態評核計畫</SimpleData>
+		<SimpleData name="descriptio">台東池上富興社區濕地</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.214732566906,23.0785734778723 121.214718231192,23.0695428891945 121.204958360964,23.0695558489976 121.204972045069,23.078586443322 121.214732566906,23.0785734778723</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">54</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">25323</SimpleData>
+		<SimpleData name="species">菊池氏細鯽</SimpleData>
+		<SimpleData name="sname">Aphyocypris kikuchii</SimpleData>
+		<SimpleData name="X">121.22000000000</SimpleData>
+		<SimpleData name="Y">23.12000000000</SimpleData>
+		<SimpleData name="X_97">272532.75571800000</SimpleData>
+		<SimpleData name="Y_97">2557588.16408000002</SimpleData>
+		<SimpleData name="Source">National Museum of Natural Science</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.224568131382,23.1237126682494 121.224553106302,23.114682137153 121.214789981976,23.1146957292778 121.214804353808,23.1237262662871 121.224568131382,23.1237126682494</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">55</SimpleData>
+		<SimpleData name="Join_Count">2</SimpleData>
+		<SimpleData name="GridID">25572</SimpleData>
+		<SimpleData name="species">菊池氏細鯽</SimpleData>
+		<SimpleData name="sname">Aphyocypris kikuchii</SimpleData>
+		<SimpleData name="X">121.22466800000</SimpleData>
+		<SimpleData name="Y">23.11715800000</SimpleData>
+		<SimpleData name="X_97">273011.34570300003</SimpleData>
+		<SimpleData name="Y_97">2557274.40462999977</SimpleData>
+		<SimpleData name="Source">University of Michigan Museum of Zoology, Division of Fishes</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.234331901397,23.1236984658692 121.234316223071,23.1146679409487 121.224553106302,23.114682137153 121.224568131382,23.1237126682494 121.234331901397,23.1236984658692</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">56</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">26089</SimpleData>
+		<SimpleData name="species">菊池氏細鯽</SimpleData>
+		<SimpleData name="sname">Aphyocypris kikuchii</SimpleData>
+		<SimpleData name="X">121.25200000000</SimpleData>
+		<SimpleData name="Y">23.30400000000</SimpleData>
+		<SimpleData name="X_97">275790.39000000001</SimpleData>
+		<SimpleData name="Y_97">2577972.25999999978</SimpleData>
+		<SimpleData name="Source">河川環境資訊平台_秀姑巒溪流域</SimpleData>
+		<SimpleData name="descriptio">卓樂橋</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.254200911388,23.3042763068507 121.254183755202,23.2952460025855 121.244407527158,23.2952615411372 121.244424023511,23.3042918521213 121.254200911388,23.3042763068507</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">57</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">26337</SimpleData>
+		<SimpleData name="species">菊池氏細鯽</SimpleData>
+		<SimpleData name="sname">Aphyocypris kikuchii</SimpleData>
+		<SimpleData name="X">121.25944000000</SimpleData>
+		<SimpleData name="Y">23.29767000000</SimpleData>
+		<SimpleData name="X_97">276537.17365499999</SimpleData>
+		<SimpleData name="Y_97">2577269.38139000023</SimpleData>
+		<SimpleData name="Source">花東縱谷農田水圳生態評核計畫</SimpleData>
+		<SimpleData name="descriptio">花蓮卓溪南安遊客中心灌溉溝渠</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.263977790668,23.3042601519808 121.263959974652,23.2952298546979 121.254183755202,23.2952460025855 121.254200911388,23.3042763068507 121.263977790668,23.3042601519808</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">58</SimpleData>
+		<SimpleData name="Join_Count">2</SimpleData>
+		<SimpleData name="GridID">26571</SimpleData>
+		<SimpleData name="species">菊池氏細鯽</SimpleData>
+		<SimpleData name="sname">Aphyocypris kikuchii</SimpleData>
+		<SimpleData name="X">121.27000000000</SimpleData>
+		<SimpleData name="Y">23.19000000000</SimpleData>
+		<SimpleData name="X_97">277639.49681099999</SimpleData>
+		<SimpleData name="Y_97">2565348.27993000019</SimpleData>
+		<SimpleData name="Source">National Museum of Natural Science</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.273533561074,23.1958792208852 121.273515196098,23.1868488061679 121.263746877745,23.1868654765128 121.263764586853,23.1958958984646 121.273533561074,23.1958792208852</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">59</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">26582</SimpleData>
+		<SimpleData name="species">菊池氏細鯽</SimpleData>
+		<SimpleData name="sname">Aphyocypris kikuchii</SimpleData>
+		<SimpleData name="X">121.26600000000</SimpleData>
+		<SimpleData name="Y">23.29500000000</SimpleData>
+		<SimpleData name="X_97">277157.65999999997</SimpleData>
+		<SimpleData name="Y_97">2576989.12999999989</SimpleData>
+		<SimpleData name="Source">河川環境資訊平台_秀姑巒溪流域</SimpleData>
+		<SimpleData name="descriptio">卓富大橋</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.27373618518,23.2952130974766 121.273717718591,23.2861827970326 121.263942167561,23.286199547009 121.263959974652,23.2952298546979 121.27373618518,23.2952130974766</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">60</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">27559</SimpleData>
+		<SimpleData name="species">菊池氏細鯽</SimpleData>
+		<SimpleData name="sname">Aphyocypris kikuchii</SimpleData>
+		<SimpleData name="X">121.31200000000</SimpleData>
+		<SimpleData name="Y">23.39900000000</SimpleData>
+		<SimpleData name="X_97">281891.42999999999</SimpleData>
+		<SimpleData name="Y_97">2588460.12999999989</SimpleData>
+		<SimpleData name="Source">河川環境資訊平台_秀姑巒溪流域</SimpleData>
+		<SimpleData name="descriptio">太平橋</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.31309501183,23.4035023883062 121.313073780162,23.3944722446143 121.303290332468,23.3944915305036 121.303310900679,23.4035216825073 121.31309501183,23.4035023883062</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">61</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">27560</SimpleData>
+		<SimpleData name="species">菊池氏細鯽</SimpleData>
+		<SimpleData name="sname">Aphyocypris kikuchii</SimpleData>
+		<SimpleData name="X">121.30800000000</SimpleData>
+		<SimpleData name="Y">23.40600000000</SimpleData>
+		<SimpleData name="X_97">281465.53999999998</SimpleData>
+		<SimpleData name="Y_97">2589264.29999999981</SimpleData>
+		<SimpleData name="Source">河川環境資訊平台_秀姑巒溪流域</SimpleData>
+		<SimpleData name="descriptio">中平橋</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.313116254113,23.4125325215499 121.31309501183,23.4035023883062 121.303310900679,23.4035216825073 121.303331479173,23.4125518240639 121.313116254113,23.4125325215499</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">62</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">27562</SimpleData>
+		<SimpleData name="species">菊池氏細鯽</SimpleData>
+		<SimpleData name="sname">Aphyocypris kikuchii</SimpleData>
+		<SimpleData name="X">121.30600000000</SimpleData>
+		<SimpleData name="Y">23.42900000000</SimpleData>
+		<SimpleData name="X_97">281302.60999999999</SimpleData>
+		<SimpleData name="Y_97">2591869.68000000017</SimpleData>
+		<SimpleData name="Source">河川環境資訊平台_秀姑巒溪流域</SimpleData>
+		<SimpleData name="descriptio">山里一號橋</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.313158770533,23.4305927566804 121.313137507012,23.4215626443423 121.303352067952,23.4215819551702 121.30337266702,23.4306120758232 121.313158770533,23.4305927566804</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">63</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">28032</SimpleData>
+		<SimpleData name="species">菊池氏細鯽</SimpleData>
+		<SimpleData name="sname">Aphyocypris kikuchii</SimpleData>
+		<SimpleData name="X">121.32300000000</SimpleData>
+		<SimpleData name="Y">23.39700000000</SimpleData>
+		<SimpleData name="X_97">283012.94000000000</SimpleData>
+		<SimpleData name="Y_97">2588345.20999999996</SimpleData>
+		<SimpleData name="Source">河川環境資訊平台_秀姑巒溪流域</SimpleData>
+		<SimpleData name="descriptio">太平溪橋</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.332663201958,23.4034619624507 121.332640643386,23.3944318361738 121.322857217245,23.3944523465034 121.322879112367,23.4034824816198 121.332663201958,23.4034619624507</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">64</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">28735</SimpleData>
+		<SimpleData name="species">菊池氏細鯽</SimpleData>
+		<SimpleData name="sname">Aphyocypris kikuchii</SimpleData>
+		<SimpleData name="X">121.35500000000</SimpleData>
+		<SimpleData name="Y">23.48100000000</SimpleData>
+		<SimpleData name="X_97">286240.54999999999</SimpleData>
+		<SimpleData name="Y_97">2597570.91999999993</SimpleData>
+		<SimpleData name="Source">河川環境資訊平台_秀姑巒溪流域</SimpleData>
+		<SimpleData name="descriptio">紅葉溪橋</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.362236894584,23.4846671428466 121.362212235093,23.4756371388699 121.352422860861,23.4756595725632 121.352446853923,23.4846895861822 121.362236894584,23.4846671428466</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">65</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">28971</SimpleData>
+		<SimpleData name="species">菊池氏細鯽</SimpleData>
+		<SimpleData name="sname">Aphyocypris kikuchii</SimpleData>
+		<SimpleData name="X">121.36900000000</SimpleData>
+		<SimpleData name="Y">23.55900000000</SimpleData>
+		<SimpleData name="X_97">287669.88000000000</SimpleData>
+		<SimpleData name="Y_97">2606206.93000000017</SimpleData>
+		<SimpleData name="Source">河川環境資訊平台_秀姑巒溪流域</SimpleData>
+		<SimpleData name="descriptio">馬蘭?溪橋</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.372255425371,23.56591355918 121.372229985571,23.5568836595697 121.362434613835,23.5569067970521 121.362459384213,23.5659367065807 121.372255425371,23.56591355918</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">66</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">29428</SimpleData>
+		<SimpleData name="species">菊池氏細鯽</SimpleData>
+		<SimpleData name="sname">Aphyocypris kikuchii</SimpleData>
+		<SimpleData name="X">121.38824200000</SimpleData>
+		<SimpleData name="Y">23.59200200000</SimpleData>
+		<SimpleData name="X_97">289624.07000000001</SimpleData>
+		<SimpleData name="Y_97">2609893.49000000022</SimpleData>
+		<SimpleData name="Source">花蓮林管處大農大富調查</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.391927885285,23.5929549865598 121.391901066621,23.5839251391297 121.382103711315,23.5839495418716 121.382129859564,23.5929793997532 121.391927885285,23.5929549865598</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">67</SimpleData>
+		<SimpleData name="Join_Count">3</SimpleData>
+		<SimpleData name="GridID">29429</SimpleData>
+		<SimpleData name="species">菊池氏細鯽</SimpleData>
+		<SimpleData name="sname">Aphyocypris kikuchii</SimpleData>
+		<SimpleData name="X">121.39009800000</SimpleData>
+		<SimpleData name="Y">23.59906000000</SimpleData>
+		<SimpleData name="X_97">289811.40999999997</SimpleData>
+		<SimpleData name="Y_97">2610675.62000000011</SimpleData>
+		<SimpleData name="Source">花蓮林管處大農大富調查</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.391954717301,23.601984823467 121.391927885285,23.5929549865598 121.382129859564,23.5929793997532 121.382156020831,23.6020092471133 121.391954717301,23.601984823467</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">68</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">29430</SimpleData>
+		<SimpleData name="species">菊池氏細鯽</SimpleData>
+		<SimpleData name="sname">Aphyocypris kikuchii</SimpleData>
+		<SimpleData name="X">121.39142800000</SimpleData>
+		<SimpleData name="Y">23.60225600000</SimpleData>
+		<SimpleData name="X_97">289946.14000000001</SimpleData>
+		<SimpleData name="Y_97">2611029.85999999987</SimpleData>
+		<SimpleData name="Source">花蓮林管處大農大富調查</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.391981562672,23.6110146498484 121.391954717301,23.601984823467 121.382156020831,23.6020092471133 121.382182195121,23.6110390839489 121.391981562672,23.6110146498484</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">69</SimpleData>
+		<SimpleData name="Join_Count">3</SimpleData>
+		<SimpleData name="GridID">29656</SimpleData>
+		<SimpleData name="species">菊池氏細鯽</SimpleData>
+		<SimpleData name="sname">Aphyocypris kikuchii</SimpleData>
+		<SimpleData name="X">121.39725300000</SimpleData>
+		<SimpleData name="Y">23.60129000000</SimpleData>
+		<SimpleData name="X_97">290540.88000000000</SimpleData>
+		<SimpleData name="Y_97">2610924.54999999981</SimpleData>
+		<SimpleData name="Source">花蓮林管處大農大富調查</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.401753400414,23.6019597815463 121.401725897654,23.5929299553564 121.391927885285,23.5929549865598 121.391954717301,23.601984823467 121.401753400414,23.6019597815463</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">70</SimpleData>
+		<SimpleData name="Join_Count">3</SimpleData>
+		<SimpleData name="GridID">29657</SimpleData>
+		<SimpleData name="species">菊池氏細鯽</SimpleData>
+		<SimpleData name="sname">Aphyocypris kikuchii</SimpleData>
+		<SimpleData name="X">121.40036200000</SimpleData>
+		<SimpleData name="Y">23.60929400000</SimpleData>
+		<SimpleData name="X_97">290855.77000000002</SimpleData>
+		<SimpleData name="Y_97">2611811.87999999989</SimpleData>
+		<SimpleData name="Source">花蓮林管處大農大富調查</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.401780916864,23.6109895972088 121.401753400414,23.6019597815463 121.391954717301,23.601984823467 121.391981562672,23.6110146498484 121.401780916864,23.6109895972088</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">71</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">30105</SimpleData>
+		<SimpleData name="species">菊池氏細鯽</SimpleData>
+		<SimpleData name="sname">Aphyocypris kikuchii</SimpleData>
+		<SimpleData name="X">121.42095000000</SimpleData>
+		<SimpleData name="Y">23.66011000000</SimpleData>
+		<SimpleData name="X_97">292941.08199999999</SimpleData>
+		<SimpleData name="Y_97">2617446.12399999984</SimpleData>
+		<SimpleData name="Source">河川環境資訊平台_花蓮溪流域</SimpleData>
+		<SimpleData name="descriptio">光復橋</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.42155303715,23.6651161756039 121.421524092318,23.6560864454189 121.411721405488,23.6561127913897 121.411749677245,23.6651425328318 121.42155303715,23.6651161756039</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">72</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">30535</SimpleData>
+		<SimpleData name="species">菊池氏細鯽</SimpleData>
+		<SimpleData name="sname">Aphyocypris kikuchii</SimpleData>
+		<SimpleData name="X">121.43460000000</SimpleData>
+		<SimpleData name="Y">23.66244000000</SimpleData>
+		<SimpleData name="X_97">294332.07000000001</SimpleData>
+		<SimpleData name="Y_97">2617707.85999999987</SimpleData>
+		<SimpleData name="Source">河川環境資訊平台_花蓮溪流域</SimpleData>
+		<SimpleData name="descriptio">馬太鞍橋(原富田橋)</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.441159713459,23.6650616008003 121.44112942249,23.6560318939241 121.431326764763,23.6560594795958 121.431356382666,23.6650891982588 121.441159713459,23.6650616008003</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">73</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">32646</SimpleData>
+		<SimpleData name="species">菊池氏細鯽</SimpleData>
+		<SimpleData name="sname">Aphyocypris kikuchii</SimpleData>
+		<SimpleData name="X">121.53813000000</SimpleData>
+		<SimpleData name="Y">23.93039000000</SimpleData>
+		<SimpleData name="X_97">304781.04100000003</SimpleData>
+		<SimpleData name="Y_97">2647419.17499999981</SimpleData>
+		<SimpleData name="Source">河川環境資訊平台_花蓮溪流域</SimpleData>
+		<SimpleData name="descriptio">木瓜溪</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.540311361541,23.9356338241417 121.54027378564,23.9266045682047 121.53045095708,23.9266387860376 121.530487849885,23.935668056468 121.540311361541,23.9356338241417</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">74</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">32648</SimpleData>
+		<SimpleData name="species">菊池氏細鯽</SimpleData>
+		<SimpleData name="sname">Aphyocypris kikuchii</SimpleData>
+		<SimpleData name="X">121.53268000000</SimpleData>
+		<SimpleData name="Y">23.94508000000</SimpleData>
+		<SimpleData name="X_97">304219.21752800001</SimpleData>
+		<SimpleData name="Y_97">2649043.20819000015</SimpleData>
+		<SimpleData name="Source">花東縱谷農田水圳生態評核計畫</SimpleData>
+		<SimpleData name="descriptio">花蓮吉安干城村灌溉溝渠出水口</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.540386569066,23.9536923040203 121.540348956014,23.9446630694145 121.530524760924,23.9446973162362 121.530561690204,23.9537265653392 121.540386569066,23.9536923040203</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">75</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">32818</SimpleData>
+		<SimpleData name="species">菊池氏細鯽</SimpleData>
+		<SimpleData name="sname">Aphyocypris kikuchii</SimpleData>
+		<SimpleData name="X">121.54127800000</SimpleData>
+		<SimpleData name="Y">23.77094400000</SimpleData>
+		<SimpleData name="X_97">305168.08303600003</SimpleData>
+		<SimpleData name="Y_97">2629760.80275999987</SimpleData>
+		<SimpleData name="Source">陳義雄</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.549449080413,23.7730709936276 121.549411160815,23.7640415609812 121.53960058884,23.7640761412494 121.539637831407,23.7731055886193 121.549449080413,23.7730709936276</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">76</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">33013</SimpleData>
+		<SimpleData name="species">菊池氏細鯽</SimpleData>
+		<SimpleData name="sname">Aphyocypris kikuchii</SimpleData>
+		<SimpleData name="X">121.55526600000</SimpleData>
+		<SimpleData name="Y">23.87406500000</SimpleData>
+		<SimpleData name="X_97">306549.08781699999</SimpleData>
+		<SimpleData name="Y_97">2641187.75532000000</SimpleData>
+		<SimpleData name="Source">University of Michigan Museum of Zoology, Division of Fishes</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.559724964848,23.8813879585782 121.559686138134,23.8723586684809 121.549867438471,23.8723940517257 121.549905584123,23.881423356836 121.559724964848,23.8813879585782</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">77</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">33183</SimpleData>
+		<SimpleData name="species">菊池氏細鯽</SimpleData>
+		<SimpleData name="sname">Aphyocypris kikuchii</SimpleData>
+		<SimpleData name="X">121.56000000000</SimpleData>
+		<SimpleData name="Y">23.78000000000</SimpleData>
+		<SimpleData name="X_97">307072.35171500000</SimpleData>
+		<SimpleData name="Y_97">2630771.56748000020</SimpleData>
+		<SimpleData name="Source">National Museum of Natural Science</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.569110814793,23.7820293257076 121.569071521672,23.7729999339194 121.559260310613,23.7730357753926 121.55929892638,23.7820651824369 121.569110814793,23.7820293257076</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">78</SimpleData>
+		<SimpleData name="Join_Count">2</SimpleData>
+		<SimpleData name="GridID">36290</SimpleData>
+		<SimpleData name="species">菊池氏細鯽</SimpleData>
+		<SimpleData name="sname">Aphyocypris kikuchii</SimpleData>
+		<SimpleData name="X">121.82000000000</SimpleData>
+		<SimpleData name="Y">24.62000000000</SimpleData>
+		<SimpleData name="X_97">333025.41442300001</SimpleData>
+		<SimpleData name="Y_97">2723936.66674999986</SimpleData>
+		<SimpleData name="Source">Fishbase</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.829628473778,24.6205189957142 121.829568910243,24.6114911004105 121.819693888396,24.6115452171938 121.819752743093,24.6205731349332 121.829628473778,24.6205189957142</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">79</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">36300</SimpleData>
+		<SimpleData name="species">菊池氏細鯽</SimpleData>
+		<SimpleData name="sname">Aphyocypris kikuchii</SimpleData>
+		<SimpleData name="X">121.83000000000</SimpleData>
+		<SimpleData name="Y">24.71000000000</SimpleData>
+		<SimpleData name="X_97">333977.69730200002</SimpleData>
+		<SimpleData name="Y_97">2733911.54364999989</SimpleData>
+		<SimpleData name="Source">The Fish Database of Taiwan</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.830225707901,24.7107973450422 121.830165853542,24.7017695595487 121.820283727755,24.7018239008307 121.820342869815,24.7108517087914 121.830225707901,24.7107973450422</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">80</SimpleData>
+		<SimpleData name="Join_Count">2</SimpleData>
+		<SimpleData name="GridID">523</SimpleData>
+		<SimpleData name="species">中華青魚將</SimpleData>
+		<SimpleData name="sname">Oryzias latipes</SimpleData>
+		<SimpleData name="X">120.16408900000</SimpleData>
+		<SimpleData name="Y">23.55607000000</SimpleData>
+		<SimpleData name="X_97">164661.82000000001</SimpleData>
+		<SimpleData name="Y_97">2606109.37999999989</SimpleData>
+		<SimpleData name="Source">成龍溼地魚類生態紀錄</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>120.167350702389,23.5641294765628 120.167407598929,23.555100341399 120.157613211291,23.5550475950348 120.157555645628,23.5640767075883 120.167350702389,23.5641294765628</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">81</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">7902</SimpleData>
+		<SimpleData name="species">中華青魚將</SimpleData>
+		<SimpleData name="sname">Oryzias latipes</SimpleData>
+		<SimpleData name="X">120.57849600000</SimpleData>
+		<SimpleData name="Y">24.32676400000</SimpleData>
+		<SimpleData name="X_97">207224.23999999999</SimpleData>
+		<SimpleData name="Y_97">2691276.91000000015</SimpleData>
+		<SimpleData name="Source">California Academy of Sciences</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>120.586118921356,24.33331391761 120.586148244827,24.324284965071 120.576294840087,24.3242577819623 120.576264818503,24.3332867231308 120.586118921356,24.33331391761</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">82</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">19818</SimpleData>
+		<SimpleData name="species">中華青魚將</SimpleData>
+		<SimpleData name="sname">Oryzias latipes</SimpleData>
+		<SimpleData name="X">121.00000000000</SimpleData>
+		<SimpleData name="Y">24.84000000000</SimpleData>
+		<SimpleData name="X_97">250000.00000000000</SimpleData>
+		<SimpleData name="Y_97">2748055.85999999987</SimpleData>
+		<SimpleData name="Source">Life Science National Tsing Hua University</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.009894779159,24.8485238670229 121.009894061263,24.8394952955739 121.0,24.8394956230435 121.0,24.8485241946273 121.009894779159,24.8485238670229</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">83</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">34157</SimpleData>
+		<SimpleData name="species">中華青魚將</SimpleData>
+		<SimpleData name="sname">Oryzias latipes</SimpleData>
+		<SimpleData name="X">121.62277800000</SimpleData>
+		<SimpleData name="Y">25.12750000000</SimpleData>
+		<SimpleData name="X_97">312798.97703900002</SimpleData>
+		<SimpleData name="Y_97">2780044.74581999984</SimpleData>
+		<SimpleData name="Source">陳義雄</SimpleData>
+		<SimpleData name="descriptio">汐止如意湖</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.624815327255,25.1361153423132 121.624769398322,25.1270876588216 121.614852878422,25.1271291293309 121.61489807847,25.1361568297528 121.624815327255,25.1361153423132</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">84</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">34869</SimpleData>
+		<SimpleData name="species">中華青魚將</SimpleData>
+		<SimpleData name="sname">Oryzias latipes</SimpleData>
+		<SimpleData name="X">121.68194400000</SimpleData>
+		<SimpleData name="Y">24.71500000000</SimpleData>
+		<SimpleData name="X_97">318994.42541099997</SimpleData>
+		<SimpleData name="Y_97">2734382.72690000013</SimpleData>
+		<SimpleData name="Source">陳義雄</SimpleData>
+		<SimpleData name="descriptio">內城太陽埤</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.682029464704,24.7205725412995 121.681980271793,24.7115444579959 121.672097038314,24.7115890581452 121.672145518455,24.7206171598837 121.682029464704,24.7205725412995</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">85</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">36611</SimpleData>
+		<SimpleData name="species">中華青魚將</SimpleData>
+		<SimpleData name="sname">Oryzias latipes</SimpleData>
+		<SimpleData name="X">121.91000000000</SimpleData>
+		<SimpleData name="Y">25.02000000000</SimpleData>
+		<SimpleData name="X_97">341843.01837300003</SimpleData>
+		<SimpleData name="Y_97">2768301.28673999989</SimpleData>
+		<SimpleData name="Source">The Fish Database of Taiwan</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.911601842123,25.0262979011768 121.911535166953,25.017270692724 121.901628149159,25.0173311021556 121.901694099911,25.0263583353491 121.911601842123,25.0262979011768</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">86</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">36647</SimpleData>
+		<SimpleData name="species">中華青魚將</SimpleData>
+		<SimpleData name="sname">Oryzias latipes</SimpleData>
+		<SimpleData name="X">121.92388900000</SimpleData>
+		<SimpleData name="Y">24.99333300000</SimpleData>
+		<SimpleData name="X_97">343265.00223200000</SimpleData>
+		<SimpleData name="Y_97">2765356.50734000001</SimpleData>
+		<SimpleData name="Source">陳義雄</SimpleData>
+		<SimpleData name="descriptio">貢寮遠望坑埤池</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.931212956333,24.9990935442942 121.931144931188,24.9900663527441 121.921240149341,24.9901280062508 121.921307451139,24.9991552230713 121.931212956333,24.9990935442942</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">87</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">36663</SimpleData>
+		<SimpleData name="species">中華青魚將</SimpleData>
+		<SimpleData name="sname">Oryzias latipes</SimpleData>
+		<SimpleData name="X">121.94250700000</SimpleData>
+		<SimpleData name="Y">24.84121100000</SimpleData>
+		<SimpleData name="X_97">345261.37000000000</SimpleData>
+		<SimpleData name="Y_97">2748519.18999999994</SimpleData>
+		<SimpleData name="Source">California Academy of Sciences</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.949847412217,24.8455053133819 121.949778510535,24.8364779843606 121.939886037957,24.8365405178873 121.939954222249,24.8455678726573 121.949847412217,24.8455053133819</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">88</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">4636</SimpleData>
+		<SimpleData name="species">高體魚旁魚皮</SimpleData>
+		<SimpleData name="sname">Rhodeus ocellatus ocellatus</SimpleData>
+		<SimpleData name="X">120.44500000000</SimpleData>
+		<SimpleData name="Y">22.77800000000</SimpleData>
+		<SimpleData name="X_97">192969.25000000000</SimpleData>
+		<SimpleData name="Y_97">2519791.16999999993</SimpleData>
+		<SimpleData name="Source">河川環境資訊平台_高屏溪流域</SimpleData>
+		<SimpleData name="descriptio">里嶺大橋</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>120.444871836795,22.7797368920417 120.444908362673,22.7707063258479 120.435170274021,22.7706721653596 120.435133107445,22.7797027165172 120.444871836795,22.7797368920417</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">89</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">4651</SimpleData>
+		<SimpleData name="species">高體魚旁魚皮</SimpleData>
+		<SimpleData name="sname">Rhodeus ocellatus ocellatus</SimpleData>
+		<SimpleData name="X">120.43460800000</SimpleData>
+		<SimpleData name="Y">22.90682900000</SimpleData>
+		<SimpleData name="X_97">192000.01138200000</SimpleData>
+		<SimpleData name="Y_97">2534077.58756999997</SimpleData>
+		<SimpleData name="Source">iNaturalist Research-grade Observations</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>120.444321723035,22.9151941507373 120.444358527303,22.9061637389308 120.434610794016,22.9061293526971 120.434573344166,22.9151597494385 120.444321723035,22.9151941507373</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">90</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">5424</SimpleData>
+		<SimpleData name="species">高體魚旁魚皮</SimpleData>
+		<SimpleData name="sname">Rhodeus ocellatus ocellatus</SimpleData>
+		<SimpleData name="X">120.47500000000</SimpleData>
+		<SimpleData name="Y">22.84700000000</SimpleData>
+		<SimpleData name="X_97">196124.34000000000</SimpleData>
+		<SimpleData name="Y_97">2527487.91999999993</SimpleData>
+		<SimpleData name="Source">河川環境資訊平台_高屏溪流域</SimpleData>
+		<SimpleData name="descriptio">溪州大橋</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>120.483554611522,22.8521122714516 120.483588712466,22.8430817299199 120.473845416839,22.843049833521 120.473810672572,22.852080361048 120.483554611522,22.8521122714516</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">91</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">5626</SimpleData>
+		<SimpleData name="species">高體魚旁魚皮</SimpleData>
+		<SimpleData name="sname">Rhodeus ocellatus ocellatus</SimpleData>
+		<SimpleData name="X">120.48900000000</SimpleData>
+		<SimpleData name="Y">22.87000000000</SimpleData>
+		<SimpleData name="X_97">197547.29999999999</SimpleData>
+		<SimpleData name="Y_97">2529996.62000000011</SimpleData>
+		<SimpleData name="Source">河川環境資訊平台_高屏溪流域</SimpleData>
+		<SimpleData name="descriptio">旗南橋</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>120.493231601683,22.870204665161 120.493265093179,22.8611741304625 120.483520493315,22.8611428026951 120.483486357841,22.8701733236472 120.493231601683,22.870204665161</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">92</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">6245</SimpleData>
+		<SimpleData name="species">高體魚旁魚皮</SimpleData>
+		<SimpleData name="sname">Rhodeus ocellatus ocellatus</SimpleData>
+		<SimpleData name="X">120.51600000000</SimpleData>
+		<SimpleData name="Y">22.96500000000</SimpleData>
+		<SimpleData name="X_97">200320.64000000001</SimpleData>
+		<SimpleData name="Y_97">2540498.29000000004</SimpleData>
+		<SimpleData name="Source">河川環境資訊平台_高屏溪流域</SimpleData>
+		<SimpleData name="descriptio">月眉橋</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>120.522119223737,22.9696307465867 120.522150959188,22.9606002855582 120.512399207618,22.9605706050809 120.512366824584,22.96960105313 120.522119223737,22.9696307465867</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">93</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">6697</SimpleData>
+		<SimpleData name="species">高體魚旁魚皮</SimpleData>
+		<SimpleData name="sname">Rhodeus ocellatus ocellatus</SimpleData>
+		<SimpleData name="X">120.54000000000</SimpleData>
+		<SimpleData name="Y">23.24100000000</SimpleData>
+		<SimpleData name="X_97">202952.00000000000</SimpleData>
+		<SimpleData name="Y_97">2571088.00000000000</SimpleData>
+		<SimpleData name="Source">河川環境資訊平台_曾文溪流域</SimpleData>
+		<SimpleData name="descriptio">曾文水庫</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>120.540672776501,23.2496282724606 120.540703695288,23.2405981076102 120.530931684213,23.2405692393616 120.530900107655,23.2495993917068 120.540672776501,23.2496282724606</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">94</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">6871</SimpleData>
+		<SimpleData name="species">高體魚旁魚皮</SimpleData>
+		<SimpleData name="sname">Rhodeus ocellatus ocellatus</SimpleData>
+		<SimpleData name="X">120.54916700000</SimpleData>
+		<SimpleData name="Y">22.89500000000</SimpleData>
+		<SimpleData name="X_97">203748.07516300000</SimpleData>
+		<SimpleData name="Y_97">2532727.03772999998</SimpleData>
+		<SimpleData name="Source">Fish collection of National Museum of Nature and Science</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>120.551614436667,22.8974719523437 120.551644109181,22.8884413715224 120.541897479555,22.8884135871666 120.541867162057,22.8974441558075 120.551614436667,22.8974719523437</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">95</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">7934</SimpleData>
+		<SimpleData name="species">高體魚旁魚皮</SimpleData>
+		<SimpleData name="sname">Rhodeus ocellatus ocellatus</SimpleData>
+		<SimpleData name="X">120.60000000000</SimpleData>
+		<SimpleData name="Y">22.59000000000</SimpleData>
+		<SimpleData name="X_97">208872.05323200001</SimpleData>
+		<SimpleData name="Y_97">2498938.93898000009</SimpleData>
+		<SimpleData name="Source">National Museum of Natural Science</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>120.601242767025,22.5905545348675 120.601268762166,22.5815235492579 120.591543797611,22.5814991210015 120.591517168498,22.5905300957873 120.601242767025,22.5905545348675</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">96</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">10525</SimpleData>
+		<SimpleData name="species">高體魚旁魚皮</SimpleData>
+		<SimpleData name="sname">Rhodeus ocellatus ocellatus</SimpleData>
+		<SimpleData name="X">120.69125200000</SimpleData>
+		<SimpleData name="Y">23.91918700000</SimpleData>
+		<SimpleData name="X_97">218567.79772599999</SimpleData>
+		<SimpleData name="Y_97">2646108.03256000020</SimpleData>
+		<SimpleData name="Source">CAS Ichthyology (ICH)</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>120.695478447927,23.9272525240366 120.695499617712,23.9182229830248 120.685677138136,23.918203213227 120.685655285489,23.9272327458625 120.695478447927,23.9272525240366</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">97</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">10534</SimpleData>
+		<SimpleData name="species">高體魚旁魚皮</SimpleData>
+		<SimpleData name="sname">Rhodeus ocellatus ocellatus</SimpleData>
+		<SimpleData name="X">120.69000000000</SimpleData>
+		<SimpleData name="Y">24.00000000000</SimpleData>
+		<SimpleData name="X_97">218460.00038499999</SimpleData>
+		<SimpleData name="Y_97">2655057.82954999991</SimpleData>
+		<SimpleData name="Source">Life Science National Tsing Hua University</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>120.695287448513,24.0085179146998 120.695308712606,23.9994884694128 120.685480075115,23.9994686241881 120.685458125119,24.0084980610887 120.695287448513,24.0085179146998</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">98</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">10535</SimpleData>
+		<SimpleData name="species">高體魚旁魚皮</SimpleData>
+		<SimpleData name="sname">Rhodeus ocellatus ocellatus</SimpleData>
+		<SimpleData name="X">120.69027800000</SimpleData>
+		<SimpleData name="Y">24.01166700000</SimpleData>
+		<SimpleData name="X_97">218491.12715700001</SimpleData>
+		<SimpleData name="Y_97">2656350.20019999985</SimpleData>
+		<SimpleData name="Source">Fish collection of National Museum of Nature and Science</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>120.695266173926,24.0175473493358 120.695287448513,24.0085179146998 120.685458125119,24.0084980610887 120.68543616429,24.0175274873371 120.695266173926,24.0175473493358</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">99</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">11106</SimpleData>
+		<SimpleData name="species">高體魚旁魚皮</SimpleData>
+		<SimpleData name="sname">Rhodeus ocellatus ocellatus</SimpleData>
+		<SimpleData name="X">120.71000000000</SimpleData>
+		<SimpleData name="Y">24.01000000000</SimpleData>
+		<SimpleData name="X_97">220497.13159800001</SimpleData>
+		<SimpleData name="Y_97">2656160.97766999993</SimpleData>
+		<SimpleData name="Source">National Museum of Natural Science</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>120.714926224353,24.0175851817935 120.714946126447,24.0085557311811 120.705116782402,24.0085371380649 120.705096194059,24.0175665808221 120.714926224353,24.0175851817935</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">100</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">13215</SimpleData>
+		<SimpleData name="species">高體魚旁魚皮</SimpleData>
+		<SimpleData name="sname">Rhodeus ocellatus ocellatus</SimpleData>
+		<SimpleData name="X">120.78000000000</SimpleData>
+		<SimpleData name="Y">24.28000000000</SimpleData>
+		<SimpleData name="X_97">227665.50678000000</SimpleData>
+		<SimpleData name="Y_97">2686050.52459000004</SimpleData>
+		<SimpleData name="Source">National Museum of Natural Science</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>120.783280269344,24.288577714603 120.783295592136,24.2795485371284 120.773445450723,24.2795341757286 120.773429431459,24.2885633471874 120.783280269344,24.288577714603</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">101</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">14727</SimpleData>
+		<SimpleData name="species">高體魚旁魚皮</SimpleData>
+		<SimpleData name="sname">Rhodeus ocellatus ocellatus</SimpleData>
+		<SimpleData name="X">120.83000000000</SimpleData>
+		<SimpleData name="Y">24.27000000000</SimpleData>
+		<SimpleData name="X_97">232740.18839500000</SimpleData>
+		<SimpleData name="Y_97">2684935.90628999984</SimpleData>
+		<SimpleData name="Source">National Museum of Natural Science</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>120.832558239717,24.2705815557608 120.832570068499,24.2615523307636 120.822721284856,24.2615411700907 120.822708760275,24.2705703904102 120.832558239717,24.2705815557608</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">102</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">15673</SimpleData>
+		<SimpleData name="species">高體魚旁魚皮</SimpleData>
+		<SimpleData name="sname">Rhodeus ocellatus ocellatus</SimpleData>
+		<SimpleData name="X">120.85948000000</SimpleData>
+		<SimpleData name="Y">24.55971000000</SimpleData>
+		<SimpleData name="X_97">235766.00000000000</SimpleData>
+		<SimpleData name="Y_97">2717019.00000000000</SimpleData>
+		<SimpleData name="Source">河川環境資訊平台_後龍溪流域</SimpleData>
+		<SimpleData name="descriptio">永興橋</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>120.861782554291,24.5685700249726 120.861792454278,24.5595411429974 120.851920511742,24.5595317673784 120.851909904622,24.5685606454601 120.861782554291,24.5685700249726</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">103</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">16278</SimpleData>
+		<SimpleData name="species">高體魚旁魚皮</SimpleData>
+		<SimpleData name="sname">Rhodeus ocellatus ocellatus</SimpleData>
+		<SimpleData name="X">120.88084000000</SimpleData>
+		<SimpleData name="Y">24.58557000000</SimpleData>
+		<SimpleData name="X_97">237932.00000000000</SimpleData>
+		<SimpleData name="Y_97">2719881.00000000000</SimpleData>
+		<SimpleData name="Source">河川環境資訊平台_後龍溪流域</SimpleData>
+		<SimpleData name="descriptio">老田寮橋</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>120.881510883927,24.5866445888738 120.881519377926,24.5776157215608 120.871646011455,24.5776076324072 120.871636809629,24.5866364963628 120.881510883927,24.5866445888738</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">104</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">17400</SimpleData>
+		<SimpleData name="species">高體魚旁魚皮</SimpleData>
+		<SimpleData name="sname">Rhodeus ocellatus ocellatus</SimpleData>
+		<SimpleData name="X">120.92000000000</SimpleData>
+		<SimpleData name="Y">24.59000000000</SimpleData>
+		<SimpleData name="X_97">241898.20800700001</SimpleData>
+		<SimpleData name="Y_97">2720368.82195999986</SimpleData>
+		<SimpleData name="Source">魚類資料庫</SimpleData>
+		<SimpleData name="descriptio">苗栗 明德水庫</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>120.921001553671,24.5956993521725 120.921007219112,24.5866704849405 120.911133130308,24.5866649820223 120.91112675669,24.595693846971 120.921001553671,24.5956993521725</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">105</SimpleData>
+		<SimpleData name="Join_Count">2</SimpleData>
+		<SimpleData name="GridID">17662</SimpleData>
+		<SimpleData name="species">高體魚旁魚皮</SimpleData>
+		<SimpleData name="sname">Rhodeus ocellatus ocellatus</SimpleData>
+		<SimpleData name="X">120.93000000000</SimpleData>
+		<SimpleData name="Y">24.52000000000</SimpleData>
+		<SimpleData name="X_97">242906.99614800001</SimpleData>
+		<SimpleData name="Y_97">2712615.40059000021</SimpleData>
+		<SimpleData name="Source">International Barcode of Life project (iBOL)</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>120.930915943865,24.5234729528104 120.930920881808,24.5144439970501 120.921052443242,24.5144391576401 120.921046799881,24.5234681113879 120.930915943865,24.5234729528104</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">106</SimpleData>
+		<SimpleData name="Join_Count">2</SimpleData>
+		<SimpleData name="GridID">19802</SimpleData>
+		<SimpleData name="species">高體魚旁魚皮</SimpleData>
+		<SimpleData name="sname">Rhodeus ocellatus ocellatus</SimpleData>
+		<SimpleData name="X">121.00700000000</SimpleData>
+		<SimpleData name="Y">24.69700000000</SimpleData>
+		<SimpleData name="X_97">250708.31000000000</SimpleData>
+		<SimpleData name="Y_97">2732226.72000000020</SimpleData>
+		<SimpleData name="Source">河川環境資訊平台_中港溪流域</SimpleData>
+		<SimpleData name="descriptio">湖光大橋</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.009883334572,24.704065416845 121.009882622238,24.6950366712619 121.0,24.6950369965766 121.0,24.7040657422942 121.009883334572,24.704065416845</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">107</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">20062</SimpleData>
+		<SimpleData name="species">高體魚旁魚皮</SimpleData>
+		<SimpleData name="sname">Rhodeus ocellatus ocellatus</SimpleData>
+		<SimpleData name="X">121.01700000000</SimpleData>
+		<SimpleData name="Y">24.68600000000</SimpleData>
+		<SimpleData name="X_97">251720.32000000001</SimpleData>
+		<SimpleData name="Y_97">2731008.47999999998</SimpleData>
+		<SimpleData name="Source">河川環境資訊平台_中港溪流域</SimpleData>
+		<SimpleData name="descriptio">十寮坑大橋</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.019765244129,24.6950356953181 121.019763820154,24.6860069392799 121.00988191025,24.6860079148202 121.009882622238,24.6950366712619 121.019765244129,24.6950356953181</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">108</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">21103</SimpleData>
+		<SimpleData name="species">高體魚旁魚皮</SimpleData>
+		<SimpleData name="sname">Rhodeus ocellatus ocellatus</SimpleData>
+		<SimpleData name="X">121.05705500000</SimpleData>
+		<SimpleData name="Y">24.67232500000</SimpleData>
+		<SimpleData name="X_97">255774.31197400001</SimpleData>
+		<SimpleData name="Y_97">2729485.68476000009</SimpleData>
+		<SimpleData name="Source">陳義雄(2010)→2007年中港溪河川情勢調查總報告</SimpleData>
+		<SimpleData name="descriptio">新竹 大坪溪 大坪橋</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.059287179531,24.6769677709312 121.059282911768,24.667938997488 121.049402429648,24.6679425715079 121.049405986118,24.6769713464305 121.059287179531,24.6769677709312</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">109</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">22154</SimpleData>
+		<SimpleData name="species">高體魚旁魚皮</SimpleData>
+		<SimpleData name="sname">Rhodeus ocellatus ocellatus</SimpleData>
+		<SimpleData name="X">121.09000000000</SimpleData>
+		<SimpleData name="Y">24.74000000000</SimpleData>
+		<SimpleData name="X_97">259103.62612599999</SimpleData>
+		<SimpleData name="Y_97">2736982.98756999988</SimpleData>
+		<SimpleData name="Source">Life Science National Tsing Hua University</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.098861816488,24.7401480178043 121.098854679286,24.731119329012 121.08896922125,24.7311255202045 121.088975644735,24.7401542115545 121.098861816488,24.7401480178043</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">110</SimpleData>
+		<SimpleData name="Join_Count">3</SimpleData>
+		<SimpleData name="GridID">22155</SimpleData>
+		<SimpleData name="species">高體魚旁魚皮</SimpleData>
+		<SimpleData name="sname">Rhodeus ocellatus ocellatus</SimpleData>
+		<SimpleData name="X">121.09400000000</SimpleData>
+		<SimpleData name="Y">24.74800000000</SimpleData>
+		<SimpleData name="X_97">259524.45000000001</SimpleData>
+		<SimpleData name="Y_97">2737868.54999999981</SimpleData>
+		<SimpleData name="Source">河川環境資訊平台_頭前溪流域</SimpleData>
+		<SimpleData name="descriptio">竹林大橋</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.098868957163,24.7491766957216 121.098861816488,24.7401480178043 121.088975644735,24.7401542115545 121.088982071346,24.7491828920298 121.098868957163,24.7491766957216</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">111</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">22185</SimpleData>
+		<SimpleData name="species">高體魚旁魚皮</SimpleData>
+		<SimpleData name="sname">Rhodeus ocellatus ocellatus</SimpleData>
+		<SimpleData name="X">121.09000000000</SimpleData>
+		<SimpleData name="Y">25.02000000000</SimpleData>
+		<SimpleData name="X_97">259083.13086000000</SimpleData>
+		<SimpleData name="Y_97">2767995.81997000007</SimpleData>
+		<SimpleData name="Source">National Museum of Natural Science</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.099084797538,25.0200319619238 121.099077552177,25.011003611608 121.089169806951,25.0110098822574 121.089176327778,25.0200382351421 121.099084797538,25.0200319619238</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">112</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">23786</SimpleData>
+		<SimpleData name="species">高體魚旁魚皮</SimpleData>
+		<SimpleData name="sname">Rhodeus ocellatus ocellatus</SimpleData>
+		<SimpleData name="X">121.16550000000</SimpleData>
+		<SimpleData name="Y">22.97491000000</SimpleData>
+		<SimpleData name="X_97">266968.93300000002</SimpleData>
+		<SimpleData name="Y_97">2541514.62699999986</SimpleData>
+		<SimpleData name="Source">河川環境資訊平台_卑南溪流域</SimpleData>
+		<SimpleData name="descriptio">寶華橋</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.165808344386,22.9792949505095 121.16579732799,22.9702642228651 121.156044572765,22.9702741211725 121.156054941147,22.9793048531441 121.165808344386,22.9792949505095</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">113</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">25576</SimpleData>
+		<SimpleData name="species">高體魚旁魚皮</SimpleData>
+		<SimpleData name="sname">Rhodeus ocellatus ocellatus</SimpleData>
+		<SimpleData name="X">121.23000000000</SimpleData>
+		<SimpleData name="Y">23.15900000000</SimpleData>
+		<SimpleData name="X_97">273512.40999999997</SimpleData>
+		<SimpleData name="Y_97">2561884.95999999996</SimpleData>
+		<SimpleData name="Source">河川環境資訊平台_秀姑巒溪流域</SimpleData>
+		<SimpleData name="descriptio">學田橋</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.234394693597,23.1598204620744 121.234378983708,23.1507899785509 121.224613251982,23.1508041994633 121.22462830731,23.1598346891659 121.234394693597,23.1598204620744</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">114</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">26077</SimpleData>
+		<SimpleData name="species">高體魚旁魚皮</SimpleData>
+		<SimpleData name="sname">Rhodeus ocellatus ocellatus</SimpleData>
+		<SimpleData name="X">121.24932000000</SimpleData>
+		<SimpleData name="Y">23.18877000000</SimpleData>
+		<SimpleData name="X_97">275523.06300000002</SimpleData>
+		<SimpleData name="Y_97">2565209.28099999996</SimpleData>
+		<SimpleData name="Source">河川環境資訊平台_秀姑巒溪流域</SimpleData>
+		<SimpleData name="descriptio">富里圳攔河堰</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.253995603738,23.1959119696062 121.2539785505,23.186881540683 121.244210214693,23.1868969986763 121.244226612058,23.1959274343079 121.253995603738,23.1959119696062</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">115</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">28501</SimpleData>
+		<SimpleData name="species">高體魚旁魚皮</SimpleData>
+		<SimpleData name="sname">Rhodeus ocellatus ocellatus</SimpleData>
+		<SimpleData name="X">121.35200000000</SimpleData>
+		<SimpleData name="Y">23.43500000000</SimpleData>
+		<SimpleData name="X_97">285996.56000000000</SimpleData>
+		<SimpleData name="Y_97">2592502.77999999980</SimpleData>
+		<SimpleData name="Source">河川環境資訊平台_秀姑巒溪流域</SimpleData>
+		<SimpleData name="descriptio">三民提防</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.352327008276,23.4395394133418 121.352303075027,23.4305093473656 121.342517016001,23.4305311196002 121.342540284479,23.4395611949484 121.352327008276,23.4395394133418</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">116</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">29121</SimpleData>
+		<SimpleData name="species">高體魚旁魚皮</SimpleData>
+		<SimpleData name="sname">Rhodeus ocellatus ocellatus</SimpleData>
+		<SimpleData name="X">121.37111100000</SimpleData>
+		<SimpleData name="Y">24.92000000000</SimpleData>
+		<SimpleData name="X_97">287484.33181900001</SimpleData>
+		<SimpleData name="Y_97">2756967.81712999986</SimpleData>
+		<SimpleData name="Source">Fish collection of National Museum of Nature and Science</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.376217132073,24.9202777627977 121.376189746956,24.9112494734905 121.366290178339,24.9112741138543 121.366316842846,24.9203024132858 121.376217132073,24.9202777627977</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">117</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">31403</SimpleData>
+		<SimpleData name="species">高體魚旁魚皮</SimpleData>
+		<SimpleData name="sname">Rhodeus ocellatus ocellatus</SimpleData>
+		<SimpleData name="X">121.48000000000</SimpleData>
+		<SimpleData name="Y">23.73400000000</SimpleData>
+		<SimpleData name="X_97">298885.23999999999</SimpleData>
+		<SimpleData name="Y_97">2625708.20000000019</SimpleData>
+		<SimpleData name="Source">河川環境資訊平台_花蓮溪流域</SimpleData>
+		<SimpleData name="descriptio">猴洞</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.480637338869,23.7371818860822 121.480604224377,23.728152313579 121.470796235117,23.7281824814242 121.470828673882,23.7372120667872 121.480637338869,23.7371818860822</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">118</SimpleData>
+		<SimpleData name="Join_Count">2</SimpleData>
+		<SimpleData name="GridID">31972</SimpleData>
+		<SimpleData name="species">高體魚旁魚皮</SimpleData>
+		<SimpleData name="sname">Rhodeus ocellatus ocellatus</SimpleData>
+		<SimpleData name="X">121.49745900000</SimpleData>
+		<SimpleData name="Y">25.04999100000</SimpleData>
+		<SimpleData name="X_97">300193.58057100000</SimpleData>
+		<SimpleData name="Y_97">2771406.82649999997</SimpleData>
+		<SimpleData name="Source">CAS Ichthyology (ICH)</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.505472987348,25.055318170881 121.505435966829,25.0462902027751 121.495525753102,25.0463235889634 121.495562047823,25.0553515707321 121.505472987348,25.055318170881</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">119</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">32445</SimpleData>
+		<SimpleData name="species">高體魚旁魚皮</SimpleData>
+		<SimpleData name="sname">Rhodeus ocellatus ocellatus</SimpleData>
+		<SimpleData name="X">121.52100000000</SimpleData>
+		<SimpleData name="Y">23.84100000000</SimpleData>
+		<SimpleData name="X_97">303047.52000000002</SimpleData>
+		<SimpleData name="Y_97">2637520.91999999993</SimpleData>
+		<SimpleData name="Source">河川環境資訊平台_花蓮溪流域</SimpleData>
+		<SimpleData name="descriptio">朝保</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.530119741487,23.8453748728702 121.530083030724,23.8363454959858 121.520266996408,23.8363789438821 121.520303027439,23.8454083349748 121.530119741487,23.8453748728702</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">120</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">33714</SimpleData>
+		<SimpleData name="species">高體魚旁魚皮</SimpleData>
+		<SimpleData name="sname">Rhodeus ocellatus ocellatus</SimpleData>
+		<SimpleData name="X">121.59000000000</SimpleData>
+		<SimpleData name="Y">23.92700000000</SimpleData>
+		<SimpleData name="X_97">310016.70000000001</SimpleData>
+		<SimpleData name="Y_97">2647020.79999999981</SimpleData>
+		<SimpleData name="Source">河川環境資訊平台_花蓮溪流域</SimpleData>
+		<SimpleData name="descriptio">花蓮溪下游</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.599252029637,23.9354152417581 121.599210355281,23.926386078365 121.589387643185,23.9264240626995 121.58942863448,23.9354532421813 121.599252029637,23.9354152417581</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">121</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">34293</SimpleData>
+		<SimpleData name="species">高體魚旁魚皮</SimpleData>
+		<SimpleData name="sname">Rhodeus ocellatus ocellatus</SimpleData>
+		<SimpleData name="X">121.63000000000</SimpleData>
+		<SimpleData name="Y">25.07000000000</SimpleData>
+		<SimpleData name="X_97">313556.94711800001</SimpleData>
+		<SimpleData name="Y_97">2773678.98991000000</SimpleData>
+		<SimpleData name="Source">National Museum of Natural Science</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.634406422003,25.0728792946578 121.634359921731,25.0638515508922 121.624448516301,25.063893564467 121.624494290157,25.0729213254166 121.634406422003,25.0728792946578</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">122</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">34495</SimpleData>
+		<SimpleData name="species">高體魚旁魚皮</SimpleData>
+		<SimpleData name="sname">Rhodeus ocellatus ocellatus</SimpleData>
+		<SimpleData name="X">121.65000000000</SimpleData>
+		<SimpleData name="Y">24.52000000000</SimpleData>
+		<SimpleData name="X_97">315864.52903999999</SimpleData>
+		<SimpleData name="Y_97">2712768.65687000006</SimpleData>
+		<SimpleData name="Source">Life Science National Tsing Hua University</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.651347631802,24.5220828876429 121.651301079188,24.5130545097026 121.641433369887,24.5130967697681 121.641479217312,24.5221251652821 121.651347631802,24.5220828876429</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">123</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">35097</SimpleData>
+		<SimpleData name="species">高體魚旁魚皮</SimpleData>
+		<SimpleData name="sname">Rhodeus ocellatus ocellatus</SimpleData>
+		<SimpleData name="X">121.70000000000</SimpleData>
+		<SimpleData name="Y">24.78000000000</SimpleData>
+		<SimpleData name="X_97">320784.44295599998</SimpleData>
+		<SimpleData name="Y_97">2741591.56430000020</SimpleData>
+		<SimpleData name="Source">National Museum of Natural Science</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.702152304218,24.7836773627423 121.702101513188,24.7746493939152 121.69221333135,24.7746954288314 121.692263407195,24.7837234166502 121.702152304218,24.7836773627423</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">124</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">35201</SimpleData>
+		<SimpleData name="species">高體魚旁魚皮</SimpleData>
+		<SimpleData name="sname">Rhodeus ocellatus ocellatus</SimpleData>
+		<SimpleData name="X">121.71047000000</SimpleData>
+		<SimpleData name="Y">24.74947000000</SimpleData>
+		<SimpleData name="X_97">321861.11800000002</SimpleData>
+		<SimpleData name="Y_97">2738213.45800000010</SimpleData>
+		<SimpleData name="Source">河川環境資訊平台_蘭陽溪流域</SimpleData>
+		<SimpleData name="descriptio">茄苳林</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.711886733009,24.7565467740959 121.711835301863,24.7475187915897 121.701949288153,24.7475654215641 121.702000005164,24.7565934233231 121.711886733009,24.7565467740959</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">125</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">35304</SimpleData>
+		<SimpleData name="species">高體魚旁魚皮</SimpleData>
+		<SimpleData name="sname">Rhodeus ocellatus ocellatus</SimpleData>
+		<SimpleData name="X">121.71673000000</SimpleData>
+		<SimpleData name="Y">24.73685000000</SimpleData>
+		<SimpleData name="X_97">322502.11400000000</SimpleData>
+		<SimpleData name="Y_97">2736819.41900000023</SimpleData>
+		<SimpleData name="Source">河川環境資訊平台_蘭陽溪流域</SimpleData>
+		<SimpleData name="descriptio">尚德橋</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.721669170648,24.7384435356439 121.72161707607,24.7294155507091 121.711732514577,24.7294627936581 121.711783895722,24.7384907981095 121.721669170648,24.7384435356439</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">126</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">35306</SimpleData>
+		<SimpleData name="species">高體魚旁魚皮</SimpleData>
+		<SimpleData name="sname">Rhodeus ocellatus ocellatus</SimpleData>
+		<SimpleData name="X">121.71679000000</SimpleData>
+		<SimpleData name="Y">24.74785000000</SimpleData>
+		<SimpleData name="X_97">322501.11800000002</SimpleData>
+		<SimpleData name="Y_97">2738037.43800000008</SimpleData>
+		<SimpleData name="Source">河川環境資訊平台_蘭陽溪流域</SimpleData>
+		<SimpleData name="descriptio">員山大橋</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.721773435842,24.7564994725891 121.721721290569,24.7474715096049 121.711835301863,24.7475187915897 121.711886733009,24.7565467740959 121.721773435842,24.7564994725891</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#綠網關注農田圳溝或埤塘池沼">
+		<SimpleData name="OBJECTID">127</SimpleData>
+		<SimpleData name="Join_Count">1</SimpleData>
+		<SimpleData name="GridID">35709</SimpleData>
+		<SimpleData name="species">高體魚旁魚皮</SimpleData>
+		<SimpleData name="sname">Rhodeus ocellatus ocellatus</SimpleData>
+		<SimpleData name="X">121.76000000000</SimpleData>
+		<SimpleData name="Y">24.77000000000</SimpleData>
+		<SimpleData name="X_97">326858.06149800000</SimpleData>
+		<SimpleData name="Y_97">2740516.31894000014</SimpleData>
+		<SimpleData name="Source">National Museum of Natural Science</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>121.761430073758,24.7743594753287 121.761375018553,24.7653316151097 121.7514877048,24.7653815462708 121.751542045217,24.7744094270943 121.761430073758,24.7743594753287</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+</Folder>
+</Document></kml>
